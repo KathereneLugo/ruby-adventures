@@ -13,6 +13,11 @@
     {
       "title": "Adoptium Temurin distribution",
       "url": "https://adoptium.net/temurin/"
+    },
+    {
+      "title": "Java Reddit",
+      "url": "https://www.reddit.com/r/learnjava/",
+      "comment": " Need professional help with this language?"
     }
   ]
 }

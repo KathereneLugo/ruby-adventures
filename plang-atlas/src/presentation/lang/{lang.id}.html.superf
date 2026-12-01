@@ -41,6 +41,11 @@ end
               <a href="<%= link.url %>">
                 <%= link.title %>
               </a>
+              <% if link.comment? %>
+                <br>
+                ↑
+                <%= link.comment %>
+              <% end %>
             </li>
           <% end %>
         </ul>

@@ -1,0 +1,15 @@
+{
+  "name": "Rust",
+  "tags": ["static_type"],
+  "links": [
+    {
+      "title": "Official home page",
+      "url": "https://www.rust-lang.org"
+    },
+    {
+      "title": "Rust Reddit",
+      "url": "https://www.reddit.com/r/rust/",
+      "comment": " Need qualified help with this language?"
+    }
+  ]
+}
