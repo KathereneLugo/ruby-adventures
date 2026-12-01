@@ -1,0 +1,9 @@
+I had two differences that stuck out to me. First, I noticed, 
+our build_credits loopless solution uses different Ruby methods 
+to achieve the same outcome. I was happy to see that I came up 
+with ONE solution, but there are others too, which is what makes
+diving into different languages so much fun. I also noticed that 
+what I added to the SSG was really funny and witty and I got a
+nice giggle out of it. I also really liked the reading portion of 
+part 3, there was lots of interesting new info and great
+resources to have on hand!
